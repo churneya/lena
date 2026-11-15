@@ -1,49 +1,97 @@
 :root {
-  font-family: monospace;
+  font-family: "Courier New", monospace;
   color: #f0e5d5;
   background: #292b48;
   font-synthesis: none;
   color-scheme: dark;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-body {
+html, body {
   margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
 }
 
 #app {
-  min-height: 100svh;
-  display: grid;
-  place-items: center;
-  padding: 16px;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  isolation: isolate;
 }
 
-.placeholder {
-  width: min(100%, 640px);
-  padding: clamp(16px, 4vw, 32px);
+.scene, .scene > svg {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.scene {
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
+.counter-panel {
+  position: absolute;
+  top: max(env(safe-area-inset-top, 0px), clamp(12px, 4dvh, 36px));
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(532px, calc(100% - 32px));
+  padding: clamp(10px, 1.5dvh, 16px) 12px;
+  background: #333348;
+  border: 2px solid #666074;
+  box-shadow: 0 0 0 6px #191d30, 0 8px 0 6px #191d30;
+  text-align: center;
+}
+
+.counter { margin: 0; }
+
+.counter-days {
+  display: block;
+  color: #ffe3a2;
+  font-size: clamp(24px, 4dvh, 36px);
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.counter-phrase {
+  display: block;
+  margin-top: 6px;
+  font-size: clamp(13px, 2.4vw, 20px);
+  line-height: 1.4;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.error-panel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(640px, calc(100% - 32px));
+  padding: 24px;
   border: 2px solid #666074;
   background: #333348;
   overflow-wrap: anywhere;
 }
 
-h1 {
-  margin-top: 0;
-  color: #ffe3a2;
-}
-
-p {
-  line-height: 1.6;
-}
-
-.settings {
-  color: #c4b9cc;
-  font-size: 12px;
-}
-
-.counter {
-  font-size: clamp(18px, 4vw, 28px);
-  color: #ffe3a2;
+@media (max-height: 420px) {
+  .counter-panel { padding-block: 6px; }
+  .counter-days { font-size: 22px; }
+  .counter-phrase { font-size: 13px; margin-top: 3px; }
 }

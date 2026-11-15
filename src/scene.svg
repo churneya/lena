@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="scene-title scene-desc" shape-rendering="crispEdges">
+  <title id="scene-title">Вечер у «Кофе-рум»</title>
+  <desc id="scene-desc">Лена в светлой куртке и голубых джинсах стоит на тротуаре перед баром. В окнах тёплый свет, над дверью полосатый навес.</desc>
+  <defs>
+    <pattern id="brick" width="96" height="48" patternUnits="userSpaceOnUse">
+      <rect width="96" height="48" fill="#684f64"/>
+      <path d="M0 0H96M0 24H96M48 0V24M0 24V48M96 24V48" fill="none" stroke="#493d53" stroke-width="4"/>
+      <path d="M6 7H39M55 31H86" stroke="#7b6073" stroke-width="3"/>
+    </pattern>
+    <pattern id="paving" width="112" height="40" patternUnits="userSpaceOnUse">
+      <rect width="112" height="40" fill="#625c70"/>
+      <path d="M0 0H112M56 0V40" stroke="#403e53" stroke-width="4"/>
+      <path d="M5 7H49" stroke="#777083" stroke-width="3"/>
+    </pattern>
+    <pattern id="skyline" width="1200" height="800" patternUnits="userSpaceOnUse">
+      <path d="M0 180H75V151H137V196H185V125H248V180H290V158H368V201H426V143H480V195H542V161H605V208H677V150H724V179H795V125H857V186H925V154H980V201H1060V141H1122V174H1200V700H0Z" fill="#373650"/>
+    </pattern>
+    <g id="bar-window">
+      <rect width="204" height="230" fill="#302d43"/>
+      <rect x="8" y="8" width="188" height="212" fill="#ac785e"/>
+      <rect x="16" y="16" width="172" height="196" fill="#dca776"/>
+      <path d="M16 16H188V55H16ZM27 125H40V143H27Z" fill="#edc18b"/>
+      <path d="M16 126H188V212H16Z" fill="#b27862"/>
+      <path d="M30 155H180V165H30ZM30 194H180V204H30Z" fill="#634e55"/>
+      <path d="M44 137H52V150H57V155H39V150H44ZM75 137H83V150H88V155H70V150H75ZM130 176H138V189H143V194H125V189H130Z" fill="#727762"/>
+      <path d="M95 8H109V220H95ZM8 101H196V113H8Z" fill="#514354"/>
+      <path d="M27 31H40V86H27Z" fill="#f7d9a0"/>
+      <rect x="-10" y="220" width="224" height="14" fill="#95808c"/>
+      <rect x="-4" y="234" width="212" height="7" fill="#393447"/>
+    </g>
+    <!-- Temporary sprite from the approved mockup, replaced in stage 4. -->
+    <g id="lena-placeholder">
+      <path d="M-25-154H21V-148H29V-134H33V-76H25V-61H-32V-78H-37V-132H-31V-148H-25Z" fill="#49332f"/>
+      <path d="M-25-147H-9V-137H-23V-89H-30V-132H-25ZM7-147H20V-137H26V-82H18V-131H7Z" fill="#79533b"/>
+      <path d="M-17-137H12V-130H19V-105H13V-95H5V-90H-9V-96H-18V-105H-23V-128H-17Z" fill="#edb69a"/>
+      <path d="M-17-133H-5V-139H12V-132H19V-122H12V-129H-5V-123H-17Z" fill="#604132"/>
+      <path d="M-16-118H-7V-114H-16ZM7-118H16V-114H7Z" fill="#533e39"/>
+      <path d="M-13-114H-9V-110H-13ZM9-114H13V-110H9Z" fill="#373a3d"/>
+      <path d="M-3-110H2V-104H-3Z" fill="#cc8d78"/>
+      <path d="M-10-102H10V-98H5V-95H-5V-98H-10Z" fill="#ac6568"/>
+      <path d="M-6-102H7V-99H-6Z" fill="#f7e3ce"/>
+      <path d="M-8-91H8V-80H-8Z" fill="#d99b82"/>
+      <path d="M-20-85H-8V-79H8V-85H22V-79H32V-65H39V-28H26V-17H-28V-27H-41V-65H-34V-78H-20Z" fill="#e4debf"/>
+      <path d="M-34-69H-24V-39H-38V-30H-43V-58H-39V-69ZM25-69H34V-58H39V-29H27V-40H25Z" fill="#a6a79c"/>
+      <path d="M-24-49H25V-37H-24ZM-24-24H25V-17H-24Z" fill="#979c96"/>
+      <path d="M-12-83L0-67L12-83H19L7-57H-6L-20-81Z" fill="#f7edcf"/>
+      <rect x="-2" y="-68" width="4" height="51" fill="#5f6463"/>
+      <path d="M-40-29H-28V-18H-31V-13H-38V-18H-42V-26ZM28-29H39V-18H36V-13H29Z" fill="#e8ae91"/>
+      <path d="M-26-17H25V4H21V30H23V57H5V48H2V11H-4V34H-7V57H-27V46H-25V15H-28Z" fill="#83a3bb"/>
+      <path d="M-26-12H-17V42H-22V52H-28V37H-25V9H-28ZM15-12H25V8H21V44H23V54H16V27H12V4H15Z" fill="#617f9e"/>
+      <path d="M-14-9H-7V22H-11V43H-17V23H-14ZM5 9H11V43H8V29H5Z" fill="#a1bbcd"/>
+      <path d="M-28 53H-7V61H-4V67H-36V61H-28ZM5 53H23V59H31V67H3V60H5Z" fill="#ede1bd"/>
+      <path d="M-36 65H-4V71H-36ZM3 65H31V71H3Z" fill="#b4a174"/>
+    </g>
+  </defs>
+  <rect x="-10000" y="-10000" width="20000" height="20000" fill="#292b48"/>
+  <rect x="-10000" y="0" width="20000" height="683" fill="url(#skyline)"/>
+  <path d="M66 63H70V67H66ZM1130 91H1134V95H1130ZM1026 41H1030V45H1026ZM194 104H198V108H194Z" fill="#b9acb9"/>
+  <rect x="179" y="227" width="842" height="461" fill="#292638"/>
+  <rect x="195" y="239" width="810" height="437" fill="url(#brick)"/>
+  <rect x="178" y="214" width="844" height="18" fill="#95818c"/>
+  <rect x="167" y="204" width="866" height="12" fill="#b19a9e"/>
+  <rect x="184" y="232" width="832" height="12" fill="#40374b"/>
+  <g id="bar-sign">
+    <rect x="361" y="253" width="478" height="94" fill="#332c3c"/>
+    <rect x="369" y="261" width="462" height="78" fill="#bba576"/>
+    <rect x="376" y="268" width="448" height="64" fill="#354c49"/>
+    <path d="M381 275H819M381 325H819" stroke="#688070" stroke-width="3"/>
+    <text x="600" y="313" text-anchor="middle" font-family="monospace" font-size="43" font-weight="bold" letter-spacing="4" fill="#f2d99a">КОФЕ-РУМ</text>
+  </g>
+  <path d="M223 357H977L1004 393H196Z" fill="#406961"/>
+  <path d="M223 357H280L263 393H196ZM343 357H400L392 393H329ZM463 357H520L517 393H454ZM583 357H640L644 393H579ZM703 357H760L771 393H704ZM823 357H880L898 393H829ZM943 357H977L1004 393H954Z" fill="#b9b490"/>
+  <rect x="196" y="393" width="808" height="14" fill="#2b4645"/>
+  <path d="M196 393H263V411H252V417H207V411H196ZM329 393H392V411H381V417H340V411H329ZM454 393H517V411H506V417H465V411H454ZM579 393H644V411H633V417H590V411H579ZM704 393H771V411H760V417H715V411H704ZM829 393H898V411H887V417H840V411H829ZM954 393H1004V411H993V417H965V411H954Z" fill="#c9bf99"/>
+  <use href="#bar-window" x="246" y="428"/>
+  <use href="#bar-window" x="750" y="428"/>
+  <rect x="509" y="416" width="180" height="260" fill="#332c40"/>
+  <rect x="519" y="426" width="160" height="250" fill="#57706a"/>
+  <rect x="530" y="437" width="138" height="142" fill="#e0b781"/>
+  <rect x="540" y="447" width="118" height="122" fill="#916a59"/>
+  <path d="M544 450H654V479H544Z" fill="#bc956e"/>
+  <rect x="542" y="594" width="114" height="64" fill="#3d5653"/>
+  <rect x="650" y="581" width="8" height="23" fill="#e3c289"/>
+  <text x="599" y="511" text-anchor="middle" font-family="monospace" font-size="13" fill="#f3d49c" transform="rotate(-5 599 511)">ОТКРЫТО</text>
+  <rect x="499" y="670" width="200" height="13" fill="#a19598"/>
+  <rect x="-10000" y="683" width="20000" height="117" fill="url(#paving)"/>
+  <rect x="-10000" y="735" width="20000" height="13" fill="#918898"/>
+  <rect x="-10000" y="748" width="20000" height="8" fill="#393b50"/>
+  <rect x="-10000" y="756" width="20000" height="44" fill="#35374c"/>
+  <path d="M61 778H190V783H61ZM1002 778H1131V783H1002Z" fill="#8d827e"/>
+  <path d="M100 367H109V687H100ZM85 682H123V693H85ZM89 337H119V346H124V375H114V384H94V375H84V346H89Z" fill="#262b3c"/>
+  <path d="M92 346H116V370H92Z" fill="#f5ce8c"/>
+  <path d="M91 334H117V339H91Z" fill="#827178"/>
+  <path d="M832 595H904L919 697H908L895 610H842L831 697H819Z" fill="#ad8664"/>
+  <rect x="831" y="608" width="66" height="75" fill="#293f3e"/>
+  <text x="864" y="634" text-anchor="middle" font-family="monospace" font-size="12" fill="#e5d4aa">КОФЕ</text>
+  <path d="M843 645H885M843 652H879M851 668H878" stroke="#a5b5a0" stroke-width="3"/>
+  <rect x="288" y="658" width="60" height="35" fill="#a36e59"/>
+  <rect x="282" y="652" width="72" height="10" fill="#c28d6a"/>
+  <path d="M298 652V625H305V615H313V635H321V607H328V626H339V652Z" fill="#68826a"/>
+  <path d="M293 633H309V640H293ZM325 619H342V626H325Z" fill="#8b9a72"/>
+  <ellipse cx="600" cy="708" rx="64" ry="11" fill="#383447" opacity=".6"/>
+  <use id="lena" href="#lena-placeholder" transform="translate(600 613) scale(1.3)"/>
+</svg>
