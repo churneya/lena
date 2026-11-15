@@ -1,0 +1,14 @@
+.git
+.idea
+.vscode
+*.iml
+.DS_Store
+node_modules
+dist
+build
+coverage
+*.log
+.env
+.env.*
+*.md
+design-preview.svg

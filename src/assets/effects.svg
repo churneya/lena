@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" shape-rendering="crispEdges" aria-hidden="true">
+  <defs>
+    <g id="pixel-star">
+      <path d="M-3-10H3V-3H10V3H3V10H-3V3H-10V-3H-3Z" fill="#d6a761"/>
+      <path d="M-2-7H2V-2H7V2H2V7H-2V2H-7V-2H-2Z" fill="#ffe3a2"/>
+    </g>
+  </defs>
+  <g id="bottle" visibility="hidden">
+    <path d="M-5-30H5V-12H10V-7H14V28H-14V-7H-10V-12H-5Z" fill="#263b31"/>
+    <path d="M-2-26H3V-8H8V1H10V24H-10V-4H-6V-8H-2Z" fill="#628957"/>
+    <rect x="-10" y="7" width="20" height="12" fill="#dfcea0"/>
+    <rect x="-6" y="-33" width="12" height="5" fill="#c7ad70"/>
+    <path d="M-7-2H-3V5H-7ZM-7 21H-3V25H-7Z" fill="#9caf6e"/>
+  </g>
+  <g id="shards" visibility="hidden">
+    <path d="M-7-5H5L0 10H-7Z" fill="#72965b"/>
+    <path d="M-6-6H6V2L-3 7Z" fill="#9caf6e"/>
+    <path d="M-5-7H5L8 6H-1Z" fill="#43694b"/>
+    <path d="M-4-8H3V8H-6Z" fill="#628957"/>
+    <path d="M-6-3H6L0 7Z" fill="#dfcea0"/>
+    <path d="M-4-5H4V6H-4Z" fill="#849f60"/>
+  </g>
+  <g id="impact-flash" visibility="hidden" transform="translate(581 450)">
+    <path d="M-8-24H8V-12H20V-5H30V5H17V17H7V27H-5V16H-19V6H-29V-5H-17V-17H-8Z" fill="#f4d994"/>
+    <path d="M-4-12H5V-5H15V4H5V14H-4V5H-14V-4H-4Z" fill="#fff2c9"/>
+  </g>
+  <g id="stars" visibility="hidden">
+    <use href="#pixel-star"/>
+    <use href="#pixel-star"/>
+    <use href="#pixel-star"/>
+  </g>
+</svg>

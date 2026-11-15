@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 224" width="96" height="224" shape-rendering="crispEdges">
+  <title>Лена — статичный спрайт для согласования</title>
+  <desc>Лицо и каштановые волосы из предыдущего макета, простая улыбка и светлая бинтовая повязка вокруг головы, без крови. Светлая куртка с серыми вставками, голубые широкие джинсы и светлая обувь.</desc>
+  <!-- Restore the previous mockup head; keep the newer outfit below. -->
+  <g id="lena-head">
+  <g transform="translate(48 166)">
+    <path d="M-25-154H21V-148H29V-134H33V-76H25V-61H-32V-78H-37V-132H-31V-148H-25Z" fill="#49332f"/>
+    <path d="M-25-147H-9V-137H-23V-89H-30V-132H-25ZM7-147H20V-137H26V-82H18V-131H7Z" fill="#79533b"/>
+    <path d="M-17-137H12V-130H19V-105H13V-95H5V-90H-9V-96H-18V-105H-23V-128H-17Z" fill="#edb69a"/>
+    <path d="M-17-133H-5V-139H12V-132H19V-122H12V-129H-5V-123H-17Z" fill="#604132"/>
+    <!-- Clean gauze wrap across the forehead, with a small side knot. -->
+    <path d="M-31-135H-23V-133H20V-135H29V-123H21V-121H-23V-123H-31Z" fill="#c5c3b7"/>
+    <path d="M-29-135H-21V-133H19V-135H27V-127H19V-125H-21V-127H-29Z" fill="#f3efdf"/>
+    <path d="M-21-132H19V-130H-21ZM-27-128H-21V-126H-27ZM19-128H25V-126H19Z" fill="#dddccd"/>
+    <path d="M27-132H33V-126H29V-120H25V-126H27Z" fill="#e8e5d7"/>
+    <path d="M29-126H33V-116H29V-112H25V-120H27V-126Z" fill="#d4d3c6"/>
+    <path d="M-16-118H-7V-114H-16ZM7-118H16V-114H7Z" fill="#533e39"/>
+    <path d="M-13-114H-9V-110H-13ZM9-114H13V-110H9Z" fill="#373a3d"/>
+    <path d="M-3-110H2V-104H-3Z" fill="#cc8d78"/>
+    <path d="M-10-102H10V-98H5V-95H-5V-98H-10Z" fill="#ac6568"/>
+    <path d="M-6-102H7V-99H-6Z" fill="#f7e3ce"/>
+    <path d="M-8-91H8V-82H-8Z" fill="#d99b82"/>
+  </g>
+  </g>
+  <!-- Cream jacket: relaxed fit, grey sleeve inserts and waist band. -->
+  <g id="lena-body">
+  <path d="M32 80H38V84H58V80H64V84H72V90H78V102H82V144H78V152H68V150H28V152H18V146H14V104H18V92H24V86H32Z" fill="#777e77"/>
+  <path d="M30 84H38V88H58V84H64V88H70V96H74V120H70V146H26V120H22V98H26V90H30Z" fill="#e5e1c9"/>
+  <path d="M20 100H26V126H22V140H18V144H16V108H20ZM70 100H76V106H80V142H74V126H70Z" fill="#d4d2bd"/>
+  <path d="M18 112H26V128H22V140H16V122H18ZM70 112H80V140H74V128H70Z" fill="#9b9f94"/>
+  <path d="M28 118H46V130H28ZM50 118H68V130H50Z" fill="#a2a69a"/>
+  <path d="M28 142H68V150H28Z" fill="#a0a699"/>
+  <path d="M32 84H38L48 98L58 84H64L54 108H42Z" fill="#f7efd9"/>
+  <path d="M44 90H52V100H44Z" fill="#a8a89a"/>
+  <path d="M46 100H50V150H46Z" fill="#666f68"/>
+  <path d="M48 104H50V142H48Z" fill="#c3c4ad"/>
+  <rect x="48" y="108" width="2" height="6" fill="#eee3bc"/>
+  <path d="M20 144H28V150H20ZM70 144H78V150H70Z" fill="#ebe6ce"/>
+  <!-- Empty hands. -->
+  <path d="M20 150H28V160H26V164H22V160H18V154H20ZM70 150H78V160H74V164H70Z" fill="#edb49a"/>
+  <path d="M20 158H24V162H22V160H20ZM74 156H78V160H74Z" fill="#cc957e"/>
+  </g>
+  <!-- Wide-leg blue jeans with seams and light denim highlights. -->
+  <g id="lena-legs">
+  <path d="M28 150H68V166H66V188H68V214H50V180H46V214H26V194H28V174H26V156H28Z" fill="#7899b3"/>
+  <path d="M30 152H38V174H36V204H32V212H26V194H28V174H26V156H30ZM62 152H68V164H66V188H68V214H62V198H60V174H58V158H62Z" fill="#587d9b"/>
+  <path d="M38 156H44V174H42V196H38ZM52 164H56V182H58V202H54V184H52Z" fill="#a5bdce"/>
+  <path d="M46 154H50V172H48V180H46Z" fill="#52728c"/>
+  <path d="M30 208H44V212H30ZM52 208H64V212H52Z" fill="#a0b5c3"/>
+  <!-- Light shoes, flat tan soles. -->
+  <path d="M28 212H46V218H44V220H20V216H26V214H28ZM50 212H66V216H72V220H50Z" fill="#eee4c8"/>
+  <path d="M20 220H44V224H20ZM50 220H72V224H50Z" fill="#b9a77a"/>
+  <path d="M28 214H40V216H28ZM54 214H64V216H54Z" fill="#fff2d6"/>
+  </g>
+</svg>

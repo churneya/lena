@@ -1,0 +1,46 @@
+services:
+  lena:
+    image: ghcr.io/churneya/lena:latest
+    platform: linux/amd64
+    environment:
+      START_DATE: ${START_DATE-2026-11-15}
+      TZ: ${TZ-Europe/Moscow}
+    networks:
+      - traefik-network
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:80/"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=traefik-network"
+
+      # Middleware
+      - "traefik.http.middlewares.lena-https.redirectscheme.scheme=https"
+      - "traefik.http.middlewares.lena-https.redirectscheme.permanent=true"
+      - "traefik.http.middlewares.lena-compress.compress=true"
+
+      # HTTP -> HTTPS
+      - "traefik.http.routers.lena-http.rule=Host(`lena.churneya.ru`)"
+      - "traefik.http.routers.lena-http.entrypoints=web"
+      - "traefik.http.routers.lena-http.middlewares=lena-https"
+      - "traefik.http.routers.lena-http.service=noop@internal"
+
+      # HTTPS
+      - "traefik.http.routers.lena-https.rule=Host(`lena.churneya.ru`)"
+      - "traefik.http.routers.lena-https.entrypoints=web-secure"
+      - "traefik.http.routers.lena-https.tls=true"
+      - "traefik.http.routers.lena-https.tls.certresolver=letsencrypt"
+      - "traefik.http.routers.lena-https.middlewares=lena-compress"
+      - "traefik.http.routers.lena-https.service=lena"
+
+      # Service
+      - "traefik.http.services.lena.loadbalancer.server.port=80"
+      - "traefik.http.services.lena.loadbalancer.passhostheader=true"
+    restart: unless-stopped
+
+networks:
+  traefik-network:
+    external: true

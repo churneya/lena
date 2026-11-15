@@ -28,30 +28,6 @@
       <rect x="-10" y="220" width="224" height="14" fill="#95808c"/>
       <rect x="-4" y="234" width="212" height="7" fill="#393447"/>
     </g>
-    <!-- Temporary sprite from the approved mockup, replaced in stage 4. -->
-    <g id="lena-placeholder">
-      <path d="M-25-154H21V-148H29V-134H33V-76H25V-61H-32V-78H-37V-132H-31V-148H-25Z" fill="#49332f"/>
-      <path d="M-25-147H-9V-137H-23V-89H-30V-132H-25ZM7-147H20V-137H26V-82H18V-131H7Z" fill="#79533b"/>
-      <path d="M-17-137H12V-130H19V-105H13V-95H5V-90H-9V-96H-18V-105H-23V-128H-17Z" fill="#edb69a"/>
-      <path d="M-17-133H-5V-139H12V-132H19V-122H12V-129H-5V-123H-17Z" fill="#604132"/>
-      <path d="M-16-118H-7V-114H-16ZM7-118H16V-114H7Z" fill="#533e39"/>
-      <path d="M-13-114H-9V-110H-13ZM9-114H13V-110H9Z" fill="#373a3d"/>
-      <path d="M-3-110H2V-104H-3Z" fill="#cc8d78"/>
-      <path d="M-10-102H10V-98H5V-95H-5V-98H-10Z" fill="#ac6568"/>
-      <path d="M-6-102H7V-99H-6Z" fill="#f7e3ce"/>
-      <path d="M-8-91H8V-80H-8Z" fill="#d99b82"/>
-      <path d="M-20-85H-8V-79H8V-85H22V-79H32V-65H39V-28H26V-17H-28V-27H-41V-65H-34V-78H-20Z" fill="#e4debf"/>
-      <path d="M-34-69H-24V-39H-38V-30H-43V-58H-39V-69ZM25-69H34V-58H39V-29H27V-40H25Z" fill="#a6a79c"/>
-      <path d="M-24-49H25V-37H-24ZM-24-24H25V-17H-24Z" fill="#979c96"/>
-      <path d="M-12-83L0-67L12-83H19L7-57H-6L-20-81Z" fill="#f7edcf"/>
-      <rect x="-2" y="-68" width="4" height="51" fill="#5f6463"/>
-      <path d="M-40-29H-28V-18H-31V-13H-38V-18H-42V-26ZM28-29H39V-18H36V-13H29Z" fill="#e8ae91"/>
-      <path d="M-26-17H25V4H21V30H23V57H5V48H2V11H-4V34H-7V57H-27V46H-25V15H-28Z" fill="#83a3bb"/>
-      <path d="M-26-12H-17V42H-22V52H-28V37H-25V9H-28ZM15-12H25V8H21V44H23V54H16V27H12V4H15Z" fill="#617f9e"/>
-      <path d="M-14-9H-7V22H-11V43H-17V23H-14ZM5 9H11V43H8V29H5Z" fill="#a1bbcd"/>
-      <path d="M-28 53H-7V61H-4V67H-36V61H-28ZM5 53H23V59H31V67H3V60H5Z" fill="#ede1bd"/>
-      <path d="M-36 65H-4V71H-36ZM3 65H31V71H3Z" fill="#b4a174"/>
-    </g>
   </defs>
   <rect x="-10000" y="-10000" width="20000" height="20000" fill="#292b48"/>
   <rect x="-10000" y="0" width="20000" height="683" fill="url(#skyline)"/>
@@ -93,12 +69,12 @@
   <path d="M91 334H117V339H91Z" fill="#827178"/>
   <path d="M832 595H904L919 697H908L895 610H842L831 697H819Z" fill="#ad8664"/>
   <rect x="831" y="608" width="66" height="75" fill="#293f3e"/>
-  <text x="864" y="634" text-anchor="middle" font-family="monospace" font-size="12" fill="#e5d4aa">КОФЕ</text>
+  <text x="864" y="634" text-anchor="middle" font-family="monospace" font-size="10" fill="#e5d4aa">НАСТОЙКИ</text>
   <path d="M843 645H885M843 652H879M851 668H878" stroke="#a5b5a0" stroke-width="3"/>
   <rect x="288" y="658" width="60" height="35" fill="#a36e59"/>
   <rect x="282" y="652" width="72" height="10" fill="#c28d6a"/>
   <path d="M298 652V625H305V615H313V635H321V607H328V626H339V652Z" fill="#68826a"/>
   <path d="M293 633H309V640H293ZM325 619H342V626H325Z" fill="#8b9a72"/>
   <ellipse cx="600" cy="708" rx="64" ry="11" fill="#383447" opacity=".6"/>
-  <use id="lena" href="#lena-placeholder" transform="translate(600 613) scale(1.3)"/>
+  <image id="lena" x="537.6" y="412.8" width="124.8" height="291.2"/>
 </svg>
