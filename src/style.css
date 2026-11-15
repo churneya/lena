@@ -1,0 +1,44 @@
+:root {
+  font-family: monospace;
+  color: #f0e5d5;
+  background: #292b48;
+  font-synthesis: none;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#app {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.placeholder {
+  width: min(100%, 640px);
+  padding: clamp(16px, 4vw, 32px);
+  border: 2px solid #666074;
+  background: #333348;
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  margin-top: 0;
+  color: #ffe3a2;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.settings {
+  color: #c4b9cc;
+  font-size: 12px;
+}
