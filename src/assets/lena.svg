@@ -21,6 +21,17 @@
     <path d="M-6-102H7V-99H-6Z" fill="#f7e3ce"/>
     <path d="M-8-91H8V-82H-8Z" fill="#d99b82"/>
   </g>
+  <g id="lena-hat" display="none">
+    <path d="M20 18H23V9H28V1H34V-7H42V-14H53V-19H69V-16H77V-11H83V-2H73V-7H66V0H69V8H73V18Z" fill="#6c283c"/>
+    <path d="M24 17H26V10H31V2H37V-5H45V-11H55V-16H68V-13H75V-9H66V-7H62V1H66V10H70V17Z" fill="#c63143"/>
+    <path d="M30 15V10H35V3H41V-4H48V-9H57V-13H67V-10H57V-6H52V0H47V8H43V15Z" fill="#ec5355"/>
+    <path d="M57 4H64V11H70V17H52V13H57Z" fill="#a1243e"/>
+    <path d="M17 16H77V19H81V25H77V28H17V25H14V19H17Z" fill="#ac9fa9"/>
+    <path d="M18 18H76V21H78V24H16V21H18Z" fill="#fff6e4"/>
+    <path d="M23 24H72V26H23Z" fill="#e2d9d7"/>
+    <path d="M78-9H89V-6H93V3H89V7H78V4H74V-5H78Z" fill="#b9acb5"/>
+    <path d="M79-7H88V-4H91V1H87V4H79V1H76V-4H79Z" fill="#fff6e4"/>
+  </g>
   </g>
   <!-- Cream jacket: relaxed fit, grey sleeve inserts and waist band. -->
   <g id="lena-body">

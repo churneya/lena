@@ -6,6 +6,7 @@ import guardrailArtwork from './assets/guardrail.svg?raw';
 import { sceneLayout } from './scene-layout';
 import { startAnimation } from './animation';
 import { createFrameRenderer } from './scene-animation';
+import { startNewYearSeason } from './new-year-season';
 
 export function createScene() {
   const container = document.createElement('div');
@@ -33,12 +34,16 @@ export function createScene() {
   characterLayer.append(sprite);
   const effects = parser.parseFromString(effectsArtwork, 'image/svg+xml').documentElement;
   Array.from(effects.children).forEach((child) => characterLayer.append(document.importNode(child, true)));
+  const snow = document.createElement('div');
+  snow.className = 'snowfall';
+  snow.setAttribute('aria-hidden', 'true');
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'lena-hit-target';
   button.setAttribute('aria-label', 'Бросить бутылку в Лену');
   button.title = 'Нажми на Лену';
-  container.append(button);
+  container.append(snow, button);
+  const stopSeason = startNewYearSeason((active) => container.classList.toggle('scene--new-year', active));
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const drawFrame = createFrameRenderer(svg);
   const render: Parameters<typeof startAnimation>[0]['render'] = (frame) => {
@@ -59,9 +64,11 @@ export function createScene() {
     for (const [name, value] of Object.entries(layout.guardrail)) guardrail.setAttribute(name, String(value));
     const camera = svg.viewBox.baseVal;
     button.style.left = `${(537.6 + layout.lenaOffset - camera.x) / camera.width * 100}%`;
-    button.style.top = `${(412.8 - camera.y) / camera.height * 100}%`;
+    button.style.setProperty('--lena-top', `${(412.8 - camera.y) / camera.height * 100}%`);
+    // The cap reaches 20 sprite units above the normal sprite viewport.
+    button.style.setProperty('--lena-winter-top', `${(412.8 - 20 * 1.3 - camera.y) / camera.height * 100}%`);
     button.style.width = `${124.8 / camera.width * 100}%`;
-    button.style.height = `${291.2 / camera.height * 100}%`;
+    button.style.bottom = `${(camera.y + camera.height - 704) / camera.height * 100}%`;
     if (!stopAnimation) {
       stopAnimation = startAnimation({
         render,
@@ -77,6 +84,7 @@ export function createScene() {
     dispose: () => {
       observer.disconnect();
       stopAnimation?.();
+      stopSeason();
     },
   };
 }

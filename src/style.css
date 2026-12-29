@@ -37,8 +37,54 @@ html, body {
   pointer-events: none;
 }
 
+.snowfall {
+  display: none;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.scene--new-year .snowfall {
+  display: block;
+}
+
+.snowfall::before, .snowfall::after {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--snow-tile-height)) 0 0;
+  background-image: url('./assets/snow.svg');
+  background-size: auto var(--snow-tile-height);
+}
+
+.snowfall::before {
+  --snow-tile-height: 360px;
+  background-position: 127px 53px;
+  opacity: .35;
+  animation: snowfall 32s steps(180) infinite;
+}
+
+.snowfall::after {
+  --snow-tile-height: 480px;
+  opacity: .72;
+  animation: snowfall 22s steps(240) infinite;
+}
+
+@keyframes snowfall {
+  to { transform: translateY(var(--snow-tile-height)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene--new-year .snowfall { display: none; }
+}
+
+.scene--new-year #lena { overflow: visible; }
+.scene--new-year #lena-hat { display: inline; }
+.scene--new-year .lena-hit-target { top: var(--lena-winter-top); }
+
 .lena-hit-target {
   position: absolute;
+  top: var(--lena-top);
   padding: 0;
   border: 0;
   background: transparent;
