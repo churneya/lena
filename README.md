@@ -79,7 +79,7 @@ docker buildx build --platform linux/amd64 \
   -t ghcr.io/churneya/lena:latest --push .
 ```
 
-Опубликован AMD64-манифест с digest `sha256:93284a58b5922f256931d20ab9396897ee93a9e1213cb186293de415d5b16e83` (версия с BMW, отбойником, превью Telegram и ударом по клику/тапу).
+Опубликован AMD64-манифест с digest `sha256:fb3ec06682e29ea8453ce3b9603f5f83a80a7da9144b0ce0f0589baf040b3ef2` (версия с BMW, отбойником, превью Telegram, ударом по клику/тапу и новогодними снегопадом и шапкой).
 В этой публикации GHCR отклонил индекс с attestations; успешно выполнен `docker push --platform linux/amd64 ghcr.io/churneya/lena:latest`. Поэтому команда повторной сборки выше отключает дополнительные attestations.
 
 Для публикации нужна локальная авторизация Docker в GHCR с правом записи пакетов. Не сохраняйте токены в проекте.
