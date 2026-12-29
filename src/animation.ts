@@ -8,6 +8,7 @@ interface AnimationOptions {
   render: (frame: SceneFrame) => void;
   visibility: EventTarget & { readonly hidden: boolean };
   motion: EventTarget & { readonly matches: boolean };
+  trigger?: EventTarget;
   random?: () => number;
 }
 
@@ -22,7 +23,7 @@ function frameAt(elapsed: number, activeTime: number): SceneFrame {
 }
 
 /** A single visible-time clock drives both the scene and the strike schedule. */
-export function startAnimation({ render, visibility, motion, random = Math.random }: AnimationOptions): () => void {
+export function startAnimation({ render, visibility, motion, trigger, random = Math.random }: AnimationOptions): () => void {
   let timer: ReturnType<typeof setTimeout> | undefined;
   let activeTime = 0;
   let previous = performance.now();
@@ -60,8 +61,22 @@ export function startAnimation({ render, visibility, motion, random = Math.rando
     }
   };
 
+  const strike = () => {
+    if (disposed || !running || visibility.hidden || motion.matches) return;
+    const now = performance.now();
+    activeTime += Math.max(0, now - previous);
+    previous = now;
+    // Ignore repeated clicks until the current sequence has fully recovered.
+    if (activeTime - strikeStarted < 2400) return;
+    clearTimeout(timer);
+    strikeStarted = activeTime;
+    nextStrike = activeTime + 10_000 + random() * 20_000;
+    tick();
+  };
+
   visibility.addEventListener('visibilitychange', sync);
   motion.addEventListener('change', sync);
+  trigger?.addEventListener('click', strike);
   render(STATIC);
   sync();
   return () => {
@@ -70,5 +85,6 @@ export function startAnimation({ render, visibility, motion, random = Math.rando
     clearTimeout(timer);
     visibility.removeEventListener('visibilitychange', sync);
     motion.removeEventListener('change', sync);
+    trigger?.removeEventListener('click', strike);
   };
 }

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="360" height="180" shape-rendering="crispEdges" role="img" aria-labelledby="bmw-title bmw-desc">
+  <title id="bmw-title">Помятая синяя BMW</title>
+  <desc id="bmw-desc">Синий седан в три четверти: узнаваемая двойная решётка, помятый капот, вмятины на дверях и повреждённый задний бампер. Машина целая, стоит на колёсах.</desc>
+  <!-- Ground shadow and wheels. -->
+  <path d="M20 160H334V166H350V172H12V166H20Z" fill="#393447" opacity=".65"/>
+  <path d="M62 116H86V122H94V152H88V164H60V158H52V128H58V120H62ZM262 118H286V124H294V154H288V166H260V160H252V130H258V122H262Z" fill="#222633"/>
+  <path d="M64 128H82V134H86V150H80V156H64V150H60V136H64ZM264 130H282V136H286V152H280V158H264V152H260V138H264Z" fill="#7b8391"/>
+  <path d="M70 132H76V152H70ZM62 140H84V146H62ZM270 134H276V154H270ZM262 142H284V148H262Z" fill="#b6bdc3"/>
+  <path d="M68 138H78V148H68ZM268 140H278V150H268Z" fill="#3d4b61"/>
+  <!-- Roof, rear windscreen and the BMW rear-pillar kink. -->
+  <path d="M38 78L80 26H190L232 66L296 82L338 106V144H300V130H292V120H282V116H262V122H252V140H100V126H92V116H64V122H54V142H22V128H14V98H20V86Z" fill="#172f56"/>
+  <path d="M38 82L84 30H188L226 70L291 85L328 108V132H302V122H292V114H262V118H252V132H102V122H92V110H64V116H54V132H26V122H20V100H28V88Z" fill="#285d98"/>
+  <path d="M82 30H188L199 42H77Z" fill="#5d93bf"/>
+  <path d="M77 42H180L208 72H56Z" fill="#a3b8bd"/>
+  <path d="M83 44H126V72H60Z" fill="#586f80"/>
+  <path d="M135 44H178L202 70H135Z" fill="#7797a5"/>
+  <path d="M85 46H119V52H81ZM141 46H174L179 52H141Z" fill="#c3d0c6"/>
+  <path d="M124 42H135V76H124ZM57 69H207V77H57Z" fill="#233c5c"/>
+  <path d="M58 57L42 78H62V70H70V64H73V57Z" fill="#345372"/>
+  <path d="M40 77H57V83H40Z" fill="#afbdc4"/>
+  <!-- Three-quarter front windscreen, with a small crack. -->
+  <path d="M188 34L228 68L211 82L180 42Z" fill="#253c54"/>
+  <path d="M192 42L218 66L207 74L187 45Z" fill="#91aeb7"/>
+  <path d="M201 49V58H205V63H211M201 57H195V62M205 62V69" fill="none" stroke="#e4ddc7" stroke-width="2"/>
+  <!-- Blue side and front body planes. -->
+  <path d="M27 85H211L230 80L284 93L316 108L299 123L251 128H103L92 108H64L52 129H26V118H20V105H29Z" fill="#3776b2"/>
+  <path d="M29 91H205V99H29ZM106 117H245V129H106Z" fill="#2e609a"/>
+  <path d="M215 88L230 83L284 95L311 108L294 113L240 102Z" fill="#548fc0"/>
+  <path d="M238 102L292 114L322 107L341 117V145H300V131H292V124H251L244 116Z" fill="#214f83"/>
+  <path d="M300 132H340V146H300ZM104 130H246V139H104Z" fill="#173c69"/>
+  <!-- Panel seams, handles, door mirror. -->
+  <path d="M110 80V110L117 119V128M177 80V109L171 117V128" fill="none" stroke="#1c426f" stroke-width="3"/>
+  <path d="M116 84H132V88H116ZM179 84H193V88H179Z" fill="#b0c0c9"/>
+  <path d="M205 74H220V79H225V87H211V83H205Z" fill="#1c3a61"/>
+  <path d="M210 75H221V79H210Z" fill="#7198b1"/>
+  <!-- Dented side: creased metal, scraped paint, not a missing door. -->
+  <path d="M133 95H147V101H159L151 108H165L151 118H133V112H122V106H135Z" fill="#214873"/>
+  <path d="M126 103H139L145 98M139 113H150L158 108" fill="none" stroke="#7295ae" stroke-width="3"/>
+  <path d="M145 99H153V102H145ZM120 111H131V114H120ZM155 116H166V119H155Z" fill="#abb2b1"/>
+  <path d="M184 101H199L193 108H202V112H184V109H178V105H184Z" fill="#295587"/>
+  <!-- Crumpled bonnet: folded ridge and shallow front corner impact. -->
+  <path d="M239 89L258 94L265 91L279 99L288 98L303 106L291 111L278 105L270 107L256 99L247 101L232 94Z" fill="#244f7c"/>
+  <path d="M238 88L252 94L259 92L271 99L281 98L297 106" fill="none" stroke="#94afbf" stroke-width="3"/>
+  <path d="M269 106H281V110H291V113H279V110H269Z" fill="#b9b6a8"/>
+  <!-- Paired BMW kidney grille and roundel. -->
+  <path d="M283 113H299V117H305V134H283ZM309 115H325V119H329V136H309Z" fill="#bac5c8"/>
+  <path d="M287 117H299V130H287ZM313 119H323V132H313Z" fill="#162a42"/>
+  <path d="M290 118V129M295 118V130M316 120V131M320 120V132" stroke="#6e8293" stroke-width="2"/>
+  <path d="M297 102H307V106H311V112H307V116H297V112H293V106H297Z" fill="#253d55"/>
+  <path d="M298 105H306V113H298Z" fill="#ece9d9"/>
+  <path d="M298 105H302V109H298ZM302 109H306V113H302Z" fill="#437fae"/>
+  <!-- One intact headlight, one cracked and pushed out of line. -->
+  <path d="M255 108H279V118H257V115H251V111H255Z" fill="#d7d4b7"/>
+  <path d="M257 110H265V115H257ZM268 111H277V116H268Z" fill="#fff1ba"/>
+  <path d="M330 112H343V120H339V125H330Z" fill="#afb5ac"/>
+  <path d="M334 113H342V118H338V122H333Z" fill="#e5d7a4"/>
+  <path d="M335 112V118H339V123" fill="none" stroke="#5a6a75" stroke-width="2"/>
+  <!-- Bent front bumper and exposed lower lip. -->
+  <path d="M297 139H317V143H329V137H344V145H338V151H315V147H296Z" fill="#293744"/>
+  <path d="M318 141H329V137H339" fill="none" stroke="#9babae" stroke-width="3"/>
+  <path d="M306 135H321V139H306Z" fill="#d5d0b7"/>
+  <!-- Rear corner: dented blue quarter, split tail-light and crooked bumper. -->
+  <path d="M21 90H38V97H44V104H34V112H21L17 105V98Z" fill="#21466f"/>
+  <path d="M20 91H35V96H29V102H20Z" fill="#c77a70"/>
+  <path d="M25 93H34V96H25Z" fill="#e2a08a"/>
+  <path d="M22 104H32L27 110H37V114H24V111H18Z" fill="#aab2b1"/>
+  <path d="M17 119H30V124H43V130H26V126H16Z" fill="#303d4d"/>
+  <path d="M35 109H44V112H35ZM39 113H48V116H39Z" fill="#94a8b5"/>
+</svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="scene-title scene-desc" shape-rendering="crispEdges">
   <title id="scene-title">Вечер у «Кофе-рум»</title>
-  <desc id="scene-desc">Лена в светлой куртке и голубых джинсах стоит на тротуаре перед баром. В окнах тёплый свет, над дверью полосатый навес.</desc>
+  <desc id="scene-desc">Лена в светлой куртке и голубых джинсах стоит на тротуаре перед баром. Рядом припаркована синяя BMW с помятым передом, боком и задом. В окнах тёплый свет, над дверью полосатый навес.</desc>
   <defs>
     <pattern id="brick" width="96" height="48" patternUnits="userSpaceOnUse">
       <rect width="96" height="48" fill="#684f64"/>
@@ -67,14 +67,16 @@
   <path d="M100 367H109V687H100ZM85 682H123V693H85ZM89 337H119V346H124V375H114V384H94V375H84V346H89Z" fill="#262b3c"/>
   <path d="M92 346H116V370H92Z" fill="#f5ce8c"/>
   <path d="M91 334H117V339H91Z" fill="#827178"/>
+  <g transform="translate(-430 0)">
   <path d="M832 595H904L919 697H908L895 610H842L831 697H819Z" fill="#ad8664"/>
   <rect x="831" y="608" width="66" height="75" fill="#293f3e"/>
   <text x="864" y="634" text-anchor="middle" font-family="monospace" font-size="10" fill="#e5d4aa">НАСТОЙКИ</text>
   <path d="M843 645H885M843 652H879M851 668H878" stroke="#a5b5a0" stroke-width="3"/>
+  </g>
   <rect x="288" y="658" width="60" height="35" fill="#a36e59"/>
   <rect x="282" y="652" width="72" height="10" fill="#c28d6a"/>
   <path d="M298 652V625H305V615H313V635H321V607H328V626H339V652Z" fill="#68826a"/>
   <path d="M293 633H309V640H293ZM325 619H342V626H325Z" fill="#8b9a72"/>
-  <ellipse cx="600" cy="708" rx="64" ry="11" fill="#383447" opacity=".6"/>
+  <ellipse id="lena-shadow" cx="600" cy="708" rx="64" ry="11" fill="#383447" opacity=".6"/>
   <image id="lena" x="537.6" y="412.8" width="124.8" height="291.2"/>
 </svg>

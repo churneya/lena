@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120" shape-rendering="crispEdges" role="img" aria-label="Дорожный отбойник из двух металлических профилей">
+  <!-- Steel uprights behind the two horizontal W-beams. -->
+  <path d="M26 8H40V112H26ZM198 8H212V112H198ZM376 8H390V112H376Z" fill="#626d7c"/>
+  <path d="M26 8H31V112H26ZM198 8H203V112H198ZM376 8H381V112H376Z" fill="#aab2b8"/>
+  <path d="M22 110H44V116H22ZM194 110H216V116H194ZM372 110H394V116H372Z" fill="#4b5363"/>
+  <!-- Upper metal profile. -->
+  <path d="M4 12H416V18H420V34H416V40H4V34H0V18H4Z" fill="#788594"/>
+  <path d="M4 12H416V17H4ZM0 18H420V23H0Z" fill="#d2d6d4"/>
+  <path d="M0 25H420V30H0Z" fill="#a8b2b9"/>
+  <path d="M4 34H416V39H4Z" fill="#525f72"/>
+  <!-- Lower metal profile, with a separate gap above it. -->
+  <path d="M4 54H416V60H420V76H416V82H4V76H0V60H4Z" fill="#788594"/>
+  <path d="M4 54H416V59H4ZM0 60H420V65H0Z" fill="#d2d6d4"/>
+  <path d="M0 67H420V72H0Z" fill="#a8b2b9"/>
+  <path d="M4 76H416V81H4Z" fill="#525f72"/>
+  <!-- Joint seams, bolts and two small reflectors. -->
+  <path d="M139 13V38M279 13V38M139 55V80M279 55V80" stroke="#687789" stroke-width="2"/>
+  <path d="M30 24H35V29H30ZM202 24H207V29H202ZM380 24H385V29H380ZM30 66H35V71H30ZM202 66H207V71H202ZM380 66H385V71H380Z" fill="#455469"/>
+  <path d="M78 18H91V32H78ZM328 18H341V32H328Z" fill="#e4d4ae"/>
+  <path d="M81 20H88V30H81ZM331 20H338V30H331Z" fill="#d39077"/>
+</svg>

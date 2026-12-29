@@ -26,7 +26,8 @@ export function createFrameRenderer(svg: SVGSVGElement) {
     show(bottle, phase === 'flight');
     if (phase === 'flight') {
       // Start within the camera on narrow phones, rather than outside the screen.
-      const startX = Math.max(svg.viewBox.baseVal.x + 26, 290);
+      const offset = Number(svg.dataset.lenaOffset ?? 0);
+      const startX = Math.max(svg.viewBox.baseVal.x + 26 - offset, 290);
       const x = Math.round(startX + (581 - startX) * p);
       const y = Math.round(380 + 70 * p - Math.sin(p * Math.PI) * 50);
       bottle.setAttribute('transform', `translate(${x} ${y}) rotate(${Math.round(-70 + 250 * p)})`);

@@ -37,6 +37,26 @@ html, body {
   pointer-events: none;
 }
 
+.lena-hit-target {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lena-hit-target:focus-visible {
+  outline: 2px dashed #ffe3a2;
+  outline-offset: 4px;
+}
+
+.lena-hit-target[aria-disabled="true"] {
+  cursor: default;
+}
+
 .counter-panel {
   position: absolute;
   top: max(env(safe-area-inset-top, 0px), clamp(12px, 4dvh, 36px));
