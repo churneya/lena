@@ -88,7 +88,33 @@ docker buildx build --platform linux/amd64 \
 docker login ghcr.io -u churneya
 ```
 
-В запросе пароля ввести GitHub Personal Access Token **classic** с правом `write:packages`, не пароль от GitHub. Не вставлять токен в команду или переписку. После успешного входа повторить команду публикации выше.
+В запросе пароля ввести GitHub Personal Access Token **classic** с правом `write:packages`, не пароль от GitHub. Не вставлять токен в команду или переписку. После успешного входа повторить команду публикации выше. Если `docker push` возвращает `denied` или `401 Bad credentials`, значит токен истёк или не имеет права `write:packages` — нужно повторить `docker login` с новым classic PAT.
+
+### GitHub, пакет и релизы
+
+- Репозиторий проекта: https://github.com/churneya/lena (публичный). Локальный `origin` — `git@github.com:churneya/lena.git`, ветка `main` синхронизирована с GitHub.
+- Пакет `ghcr.io/churneya/lena` (публичный) привязан к репозиторию `churneya/lena` через настройки пакета (**Connect repository**) и отображается в разделе **Packages** репозитория: https://github.com/users/churneya/packages/container/package/lena.
+- Релиз `v1.0.0` создан из тега `v1.0.0` на коммите `bbfa1ae`: https://github.com/churneya/lena/releases/tag/v1.0.0. Опубликованный образ этой версии — `ghcr.io/churneya/lena:latest` с digest `sha256:fb3ec06682e29ea8453ce3b9603f5f83a80a7da9144b0ce0f0589baf040b3ef2`.
+- GitHub не создаёт Release автоматически при публикации образа в GHCR: релиз — это git-тег с описанием, а связь с пакетом обеспечивается привязкой пакета к репозиторию, одинаковым тегом версии и ссылкой/digest в описании релиза.
+
+Для нового релиза нужно собрать и запушить образ с тегом `latest` и версионным тегом, затем создать git-тег на соответствующем коммите `main`, отправить его в `origin` и оформить GitHub Release с описанием изменений и ссылкой на образ:
+
+```sh
+VERSION=v1.1.0
+docker buildx build --platform linux/amd64 \
+  --provenance=false --sbom=false \
+  -t ghcr.io/churneya/lena:latest \
+  -t ghcr.io/churneya/lena:$VERSION --push .
+git tag -a $VERSION -m "Релиз $VERSION"
+git push origin main
+git push origin $VERSION
+```
+
+Если пакет ещё не привязан к репозиторию, его можно привязать вручную в **Package settings → Connect repository**. Для автоматической привязки будущих публикаций в `Dockerfile` добавляется OCI-метка:
+
+```dockerfile
+LABEL org.opencontainers.image.source="https://github.com/churneya/lena"
+```
 
 Пример конфигурации сервера: [`compose.yaml.example`](compose.yaml.example). Он использует готовый образ, не собирает приложение на сервере и не открывает порт Nginx напрямую наружу.
 
